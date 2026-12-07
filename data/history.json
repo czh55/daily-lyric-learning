@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "artist": "frank-ocean",
+      "artistName": "Frank Ocean",
+      "title": "Ivy",
+      "slug": "frank-ocean-ivy",
+      "file": "assets/lessons/2026-12-07-frank-ocean-ivy.md"
+    },
+    {
       "date": "2026-12-06",
       "artist": "6lack",
       "artistName": "6LACK",
