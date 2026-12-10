@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "artist": "gallant",
+      "artistName": "Gallant",
+      "title": "Bourbon",
+      "slug": "gallant-bourbon",
+      "file": "assets/lessons/2026-12-10-gallant-bourbon.md"
+    },
+    {
       "date": "2026-12-09",
       "artist": "her",
       "artistName": "H.E.R.",
