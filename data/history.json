@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-12-12",
+      "artist": "frank-ocean",
+      "artistName": "Frank Ocean",
+      "title": "Nights",
+      "slug": "frank-ocean-nights",
+      "file": "assets/lessons/2026-12-12-frank-ocean-nights.md"
+    },
+    {
       "date": "2026-12-11",
       "artist": "sampha",
       "artistName": "Sampha",
