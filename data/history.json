@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-12-13",
+      "artist": "daniel-caesar",
+      "artistName": "Daniel Caesar",
+      "title": "Best Part",
+      "slug": "daniel-caesar-best-part",
+      "file": "assets/lessons/2026-12-13-daniel-caesar-best-part.md"
+    },
+    {
       "date": "2026-12-12",
       "artist": "frank-ocean",
       "artistName": "Frank Ocean",
