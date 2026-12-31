@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-12-31",
+      "artist": "daniel-caesar",
+      "artistName": "Daniel Caesar",
+      "title": "Unconditional",
+      "slug": "daniel-caesar-unconditional",
+      "file": "assets/lessons/2026-12-31-daniel-caesar-unconditional.md"
+    },
+    {
       "date": "2026-12-30",
       "artist": "sampha",
       "artistName": "Sampha",
